@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ANUU ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{
+background:linear-gradient(135deg,#ff5f9e,#ff8fc7,#ffd8ea);
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:#fff;
+}
+
+.entry,.main{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+transition:.8s;
+}
+
+.main{display:none;}
+
+.card{
+width:90%;
+max-width:420px;
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+text-align:center;
+box-shadow:0 10px 35px rgba(0,0,0,.2);
+animation:pop 1s;
+}
+
+@keyframes pop{
+from{transform:scale(.8);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+
+input{
+padding:12px;
+width:220px;
+border:none;
+border-radius:30px;
+outline:none;
+text-align:center;
+margin-top:15px;
+}
+
+button{
+margin-top:18px;
+padding:12px 35px;
+border:none;
+border-radius:30px;
+background:#ff2d75;
+color:#fff;
+font-size:17px;
+cursor:pointer;
+}
+
+h1{
+font-family:"Great Vibes",cursive;
+font-size:55px;
+}
+
+.name{
+font-size:58px;
+font-weight:900;
+letter-spacing:4px;
+text-shadow:0 0 15px #fff;
+margin-bottom:10px;
+}
+
+p{
+margin-top:18px;
+line-height:1.8;
+font-size:16px;
+}
+
+.end{
+margin-top:20px;
+font-weight:bold;
+font-size:20px;
+color:#fff;
+}
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:fly linear infinite;
+}
+
+@keyframes fly{
+0%{transform:translateY(100vh);opacity:0;}
+20%{opacity:1;}
+100%{transform:translateY(-120px);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="entry" id="entry">
+<div class="card">
+<h1>A Special Surprise 💖</h1>
+<input type="password" id="pass" placeholder="Enter Password">
+<button onclick="openGift()">Open Gift 🎁</button>
+</div>
+</div>
+
+<div class="main" id="main">
+<div class="card">
+
+<div style="font-size:45px;">🎂</div>
+
+<div class="name">ANUU</div>
+
+<h2>Happy Birthday ❤️</h2>
+
+<p>
+Dear <b>ANUU</b>,<br><br>
+
+May your smile always stay as beautiful as it is today. 🌸<br><br>
+
+Keep believing in yourself because you are capable of achieving every dream you have. Never let failures stop you—every new day is another chance to shine brighter. ✨<br><br>
+
+May this birthday bring endless happiness, success, good health, and beautiful memories into your life. 💖
+</p>
+
+<div class="end">
+Keep Smiling Always ❤️
+</div>
+
+</div>
+</div>
+
+<script>
+
+function openGift(){
+let p=document.getElementById("pass").value;
+
+if(p.toUpperCase()=="ANUU"){
+document.getElementById("entry").style.display="none";
+document.getElementById("main").style.display="flex";
+}
+
+else{
+alert("Wrong Password ❤️");
+}
+
+}
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤";
+h.style.left=Math.random()*100+"vw";
+h.style.color=["#ff004f","#ff5c8a","#ffffff","#ff8fab"][Math.floor(Math.random()*4)];
+h.style.fontSize=(18+Math.random()*25)+"px";
+h.style.animationDuration=(5+Math.random()*4)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),9000);
+},250);
+
+</script>
+
+</body>
+</html>
